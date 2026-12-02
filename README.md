@@ -1,6 +1,17 @@
 # Advent of Code
 Solutions to Advent of code problems
 
+# 2026
+## Python `4/24 🌟`
+
+* [Day01](2026/python/Day01): `2/2 🌟`
+* [Day02](2026/python/Day02): `2/2 🌟`
+
+## C `4/24 🌟`
+
+* [Day01](2026/c/Day01): `2/2 🌟`
+* [Day02](2026/c/Day02): `2/2 🌟`
+
 # 2025
 ## Python `24/24 🌟`
 
